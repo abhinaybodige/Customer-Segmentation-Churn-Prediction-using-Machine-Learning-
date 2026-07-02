@@ -1,0 +1,2 @@
+# Customer-Segmentation-Churn-Prediction-using-Machine-Learning-
+A Machine Learning project that performs customer segmentation using K-Means clustering and predicts customer churn using classification models. It includes data preprocessing, exploratory data analysis, feature engineering, model evaluation, and visualizations to support data-driven business decisions and improve customer retention.
